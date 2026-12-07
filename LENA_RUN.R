@@ -4,7 +4,7 @@ setwd(MAIN_PATH)
 
 #Path Github Token (do NOT include in Repository)
 WD_GITHUB_TOKEN <- "C:/Github_Token/token.txt"
-bla
+
 #Load Libraries and Functions
 source("./Config/load_libraries_functions.R",encoding = "UTF-8")
 
