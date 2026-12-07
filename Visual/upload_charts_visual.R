@@ -1,0 +1,27 @@
+library(RCurl)
+
+###Set path with the charts
+setwd("C:/Users/simon/OneDrive/SDA_eidgenoessische_abstimmungen/Grafiken")
+
+###Get Folders
+folders <- list.dirs(recursive = FALSE)
+
+###Upload chart in each folder
+for (folder in folders) {
+#Set wd
+setwd(folder)
+
+#Get name of .zip file
+zipfile_name <- list.files(pattern=".zip")
+
+#Upload data
+ftp_adress <- paste0(Sys.getenv("ftp_url_sda"),zipfile_name)
+ftpUpload(zipfile_name, ftp_adress,userpwd=Sys.getenv("ftp_visual"))
+
+#set wd back
+setwd("..")
+
+print(paste0("Chart ",zipfile_name," uploaded successfully"))
+Sys.sleep(5)
+}
+
