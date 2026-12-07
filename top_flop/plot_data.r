@@ -14,8 +14,8 @@ plot_the_data_with_dwrp(obj_3_flop_fr, obj_3_flop_fr_id, title_3_flop_fr_id$FR_f
 plot_the_data_with_dwrp(obj_4_top_fr,  obj_4_top_fr_id,  title_4_top_fr_id$FR_top,   "OFS")
 plot_the_data_with_dwrp(obj_4_flop_fr, obj_4_flop_fr_id, title_4_flop_fr_id$FR_flop, "OFS")
 
-#plot_the_data_with_dwrp(obj_5_top_fr,  obj_5_top_fr_id,  title_5_top_fr_id$FR_top,   "OFS")
-#plot_the_data_with_dwrp(obj_5_flop_fr, obj_5_flop_fr_id, title_5_flop_fr_id$FR_flop, "OFS")
+plot_the_data_with_dwrp(obj_5_top_fr,  obj_5_top_fr_id,  title_5_top_fr_id$FR_top,   "OFS")
+plot_the_data_with_dwrp(obj_5_flop_fr, obj_5_flop_fr_id, title_5_flop_fr_id$FR_flop, "OFS")
 
 
 # DE
@@ -31,8 +31,8 @@ plot_the_data_with_dwrp(obj_3_flop_de, obj_3_flop_de_id, title_3_flop_de_id$DE_f
 plot_the_data_with_dwrp(obj_4_top_de,  obj_4_top_de_id,  title_4_top_de_id$DE_top,   "BFS")
 plot_the_data_with_dwrp(obj_4_flop_de, obj_4_flop_de_id, title_4_flop_de_id$DE_flop, "BFS")
 
-#plot_the_data_with_dwrp(obj_5_top_de,  obj_5_top_de_id,  title_5_top_de_id$DE_top,   "BFS")
-#plot_the_data_with_dwrp(obj_5_flop_de, obj_5_flop_de_id, title_5_flop_de_id$DE_flop, "BFS")
+plot_the_data_with_dwrp(obj_5_top_de,  obj_5_top_de_id,  title_5_top_de_id$DE_top,   "BFS")
+plot_the_data_with_dwrp(obj_5_flop_de, obj_5_flop_de_id, title_5_flop_de_id$DE_flop, "BFS")
 
 
 # IT
@@ -48,5 +48,5 @@ plot_the_data_with_dwrp(obj_3_flop_it, obj_3_flop_it_id, title_3_flop_it_id$IT_f
 plot_the_data_with_dwrp(obj_4_top_it,  obj_4_top_it_id,  title_4_top_it_id$IT_top,   "UFS")
 plot_the_data_with_dwrp(obj_4_flop_it, obj_4_flop_it_id, title_4_flop_it_id$IT_flop, "UFS")
 
-#plot_the_data_with_dwrp(obj_5_top_it,  obj_5_top_it_id,  title_5_top_it_id$IT_top,   "UFS")
-#plot_the_data_with_dwrp(obj_5_flop_it, obj_5_flop_it_id, title_5_flop_it_id$IT_flop, "UFS")
+plot_the_data_with_dwrp(obj_5_top_it,  obj_5_top_it_id,  title_5_top_it_id$IT_top,   "UFS")
+plot_the_data_with_dwrp(obj_5_flop_it, obj_5_flop_it_id, title_5_flop_it_id$IT_flop, "UFS")
