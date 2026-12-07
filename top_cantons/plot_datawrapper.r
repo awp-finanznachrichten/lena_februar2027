@@ -3,9 +3,9 @@
 
 
 #chart id
-id_fr <- "sNmIr"
-id_de <- "880xW"
-id_it <- "zSLhV"
+id_fr <- ""
+id_de <- ""
+id_it <- ""
 
 
 
