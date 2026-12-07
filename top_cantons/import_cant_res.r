@@ -1,6 +1,6 @@
 ##importer res. cantonaux
 
-link <- "https://ogd-static.voteinfo-app.ch/v1/ogd/sd-t-17-02-20261129-eidgAbstimmung.json"
+link <- "https://ogd-static.voteinfo-app.ch/v1/ogd/sd-t-17-02-20270228-eidgAbstimmung.json"
 
 vot_raw <- jsonlite::fromJSON(link)
 
@@ -25,10 +25,8 @@ issues <- vot_raw$schweiz$vorlagen$vorlagenTitel %>%
 mapping_issues <- vot_raw$schweiz$vorlagen %>%
   purrr::pluck() %>%
   dplyr::bind_rows() %>%
-  group_by(vorlagenId) %>%
-  #mutate(vorlagenId = case_when(vorlagenId == 6780 ~ 6800, #a supprimer! 6821,6822,6830,6840,6850
-   #                             vorlagenId == 6790 ~ 6810)) %>% #a supprimer
-  mutate(issue_number = case_when(vorlagenId == 6900 ~ 1,
+  group_by(vorlagenId) %>% 
+mutate(issue_number = case_when(vorlagenId == 6900 ~ 1,
                                   vorlagenId == 6910 ~ 2,
                                   vorlagenId == 6920 ~ 3,
                                   vorlagenId == 6930 ~ 4)) %>%
@@ -40,15 +38,6 @@ mapping_issues <- vot_raw$schweiz$vorlagen %>%
  # purrr::pluck() %>%
   #dplyr::bind_rows()
 
-
-#%>%
- # dplyr::group_by(langKey) %>%
-#  dplyr::mutate(issue_number = dplyr::row_number()) %>%
- # tidyr::pivot_wider(names_from = langKey,
-                    # values_from = text)
-
-
-  
 cant_link <- "https://raw.githubusercontent.com/awp-finanznachrichten/lena_november2026/refs/heads/main/Output_Switzerland/CH_AHV_Finanzierung_all_data.csv"
 
 cant_names <- readr::read_csv(cant_link) %>%
@@ -83,21 +72,15 @@ cant <- vot_raw$schweiz$vorlagen$kantone %>%
   dplyr::left_join(cant_names, by = c("geoLevelnummer" = "Kantons_Nr")) %>%
   dplyr::rename(name = canton_name) %>%
   dplyr::left_join(mapping_issues, by = c("issue_number" = "issue_number")) %>%
-  filter(langKey == "fr",
-         #issue_number !=3
-         ) 
+  filter(langKey == "fr") 
 
 #glimpse(cant)
-
-#set.seed(123)  # optionnel : pour reproductibilité
 
 #cant_test <- cant %>%
  # dplyr::mutate(
   #  cantonJaStimmenInProzent = round(runif(n(), 0, 100), 1),
   #  cantonNoStimmenInProzent = round(runif(n(), 0, 100), 1)
   #)
-
-#glimpse(cant_test)
 
 #cant <- cant_test
 
